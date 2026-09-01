@@ -41,6 +41,7 @@ See table for commonly used vendors:
 |[VWR/Aventor](https://www.vwr.com/dk/en/?_gl=1*vdbvsn*_up*MQ..*_ga*MjQ0NTk4ODUwLjE3ODM0MzA2MzM.*_ga_NFWYPDTSMD*czE3ODM0MzA2MzIkbzEkZzAkdDE3ODM0MzA2MzIkajYwJGwwJGgw)|
 |[Thermo Fisher](https://www.thermofisher.com/dk/en/home.html) (PCR reagents)|
 
+Note: If you are looking for a cheaper alternative to qiagen extraction kits, talk to the lab manager about trying out kits from [Omega](https://omegabiotek.com/), magnetic extractions with [Integra](https://www.integra-biosciences.com/denmark/en/nucleic-acid-extraction/clean-blood-tissue-dna-kit), [Ampliqon](https://ampliqon.com/da/pcr-enzymer/pcr-enzymer/genotyping/q-extract-dna-extraction-pcr-kit/), [Bio-Rad](https://www.bio-rad.com/en-dk/category/nucleic-acid-extraction-purification?ID=5dcc6533-68a3-44c3-9502-938fb84d9fc6&WT_mc_id=260114050263&s_kwcid=AL%2118120%213%21695727856508%21%21%21g%21%21%2115996395757%21137889175132&gad_source=1&gad_campaignid=15996395757&gbraid=0AAAAAD4vkvANl62viWZDhubJZdHEx5Kda&gclid=Cj0KCQjw79nUBhCgARIsADSHka05-VwLUjD5Xh27xNyFUEHjfMJdHzNyHTGuntmBIgaMPF365erLblEaAtUeEALw_wcB), [Invitrogen/Thermo](https://www.thermofisher.com/order/catalog/product/K182001) or [Zymo](https://zymoresearch.eu/pages/dna-extraction?srsltid=AfmBOoosPnU0viekuHD7PVn8Bq5SKO8rWQ54B1QaxAYyX_O79L2Jr06a). Some of these companies sell their kits at 1/3 the price and sometimes will give you a free trial! 
 </details>
 
 <details>
