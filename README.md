@@ -11,6 +11,7 @@ Here you can:
 <br>
   
 * [Onboarding](/docs/Onboarding.pdf)
+* [Agreement](/docs/agreement.pdf)
 * [Cleaning](/docs/Cleaning.pdf)
 * [Sign In](/docs/LabSignIn.pdf)
 * [Taq tracking](/docs/TaqUsageTracking.pdf)
