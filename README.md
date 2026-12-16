@@ -18,6 +18,7 @@ Here you can:
 * [Sign In](/docs/LabSignIn.pdf)
 * [Taq tracking](/docs/TaqUsageTracking.pdf)
 * [Qubit tracking](/docs/QubitUsageTracking.pdf)
+* [Chemical risk assessment template](/docs/Excample-chemical-risk-assessment.xlsx)
 
 </details>
 
