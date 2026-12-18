@@ -3,7 +3,7 @@ Welcome to the github for the Museomics Laboratory for the Natural History Museu
 
 Museum collections and herbaria contain specimens that provide valuable insights into the past. Museomics employs molecular methods to recover genetic material from these historical specimens, enabling researchers to investigate biodiversity, trait evolution, extinction, disease, and environmental change across decades or even centuries. Obtaining DNA from museum specimens can be challenging due to degradation caused by age, preservation methods, or limited source material. Despite these challenges, the NHMD Museomics Facility supports researchers through DNA extraction, purification, quantification, and nanopore sequencing of museum specimens and related research projects. Through innovative "megabarcoding" approaches, we also enable the cost-effective sequencing of thousands of DNA barcodes from individual organisms, facilitating rapid biodiversity assessment and documentation. Together, these approaches unlock the genetic potential of museum collections and provide new opportunities to answer questions about the past, present, and future of biodiversity.
 
-All publications resulting from work performed in the museomics laboratories should include the text: **The analyses for this study were carried out at the Danish Facility for Museomics supported by Villum Fonden (VIL79753).**
+All publications resulting from work performed in the museomics laboratories should include the text: **The analyses for this study were carried out at the Danish Facility for Museomics at the Natural History Museum Denmark, supported by Villum Fonden (VIL79753).**
 
 
 Here you can:
@@ -129,7 +129,7 @@ If you want to book a specific room and time in the laboratory, do so using [KU 
 <summary>Read about our work</summary>
 <br>
 
-All publications resulting from work performed in the museomics laboratories should include the text: The analyses for this study were carried out at the Danish Facility for Museomics supported by Villum Fonden (VIL79753).
+All publications resulting from work performed in the museomics laboratories should include the text:The analyses for this study were carried out at the Danish Facility for Museomics at the Natural History Museum Denmark, supported by Villum Fonden (VIL79753).
 
 * [Unlocking natural history collections to improve eDNA reference databases and biodiversity monitoring](https://academic.oup.com/bioscience/advance-article/doi/10.1093/biosci/biaf140/8251452?utm_source=advanceaccess&utm_campaign=bioscience&utm_medium=email)
 * [Mega-Barcoding Projects: Delivering National DNA Barcoding Initiatives for Plants](https://link.springer.com/protocol/10.1007/978-1-0716-3581-0_27)
